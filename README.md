@@ -3,7 +3,7 @@
 ║                                                                      ║
 ║        🦅  ALBANIA CTF PANEL  v3.0                                   ║
 ║        Attack & Defense Infrastructure · AI-Powered                  ║
-║        © exploitcartel — Built for War                                 ║
+║        © Edison Plaku — Built for War                                 ║
 ║                                                                      ║
 ╚══════════════════════════════════════════════════════════════════════╝
 ```
@@ -347,7 +347,7 @@ For complex services (binary exploitation, deserialization, custom protocols), C
 ```
 MIT License
 
-Copyright (c) 2026 exploitcartel
+Copyright (c) 2026 Edison Plaku
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -373,7 +373,7 @@ THE SOFTWARE.
 <div align="center">
 
 ```
-Built by exploitcartel for the Albanian National Team
+Built by Edison Plaku for the Albanian National Team
 Attack & Defense — Play to Win  🦅🇦🇱
 CyberChallenge.IT 2026
 ```
